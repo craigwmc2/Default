@@ -1,7 +1,7 @@
 name: Value screen
 on:
   schedule:
-    - cron: "30 21 * * 1,4"   # Monday and Thursday, after the close (GitHub can start scheduled jobs hours late)
+    - cron: "17 21 * * 1,4"   # Monday and Thursday after the close; off the :30 mark. GitHub often starts scheduled jobs hours late, so the analysis task now runs at 6:15 AM ET the next day
   workflow_dispatch:
   push:
     paths: ["screen/screen.py", ".github/workflows/screen.yml"]
