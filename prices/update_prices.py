@@ -6,7 +6,20 @@ Exits nonzero if any ticker has no data at all, so a failed run is visible in Gi
 """
 import csv, datetime as dt, json, os, sys, urllib.request
 
-TICKERS = ["IAG","EQX","BTG","T","FNB","HBAN","VTRS","MAT","KHC","SFD","SPY","VTV","ZTO","YMM","ING"]
+HERE = os.path.dirname(__file__)
+# Benchmarks and the positions closed Nov. 7, 2026 (kept so their history stays current).
+EXTRA = ["SPY","VTV","IAG","EQX","BTG","T","FNB","HBAN","VTRS","MAT","KHC","SFD"]
+
+def portfolio_tickers():
+    """Current paper portfolio, read from prices/positions.json so adding or removing a holding there is enough."""
+    try:
+        rows = json.load(open(os.path.join(HERE, "positions.json")))
+        return [str(r["ticker"]).strip().upper() for r in rows if r.get("ticker")]
+    except Exception as e:
+        print(f"WARNING: could not read positions.json ({e}); fetching benchmarks and history only")
+        return []
+
+TICKERS = list(dict.fromkeys(portfolio_tickers() + EXTRA))
 OUT = os.path.join(os.path.dirname(__file__), "prices.csv")
 START = dt.date(2026, 10, 14)
 UA = {"User-Agent": "Mozilla/5.0 (paper-portfolio price updater)"}
