@@ -6,7 +6,7 @@ Exits nonzero if any ticker has no data at all, so a failed run is visible in Gi
 """
 import csv, datetime as dt, json, os, sys, urllib.request
 
-TICKERS = ["IAG","EQX","BTG","T","KEY","VLY","FNB","HBAN","VTRS","MAT","KHC","SFD","SPY","VTV","ZTO","YMM","ING"]
+TICKERS = ["IAG","EQX","BTG","T","FNB","HBAN","VTRS","MAT","KHC","SFD","SPY","VTV","ZTO","YMM","ING"]
 OUT = os.path.join(os.path.dirname(__file__), "prices.csv")
 START = dt.date(2026, 10, 14)
 UA = {"User-Agent": "Mozilla/5.0 (paper-portfolio price updater)"}
