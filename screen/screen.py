@@ -293,7 +293,7 @@ def main():
             elif "skip" in r: why = r["skip"] + (f" (price ${r['price']:.2f})" if r.get("price") else "")
             else: why = f"ranked {r['rank']} (score {r['score']}, after risk {r['after_risk']}), crowded out of the top lists"
             changes["exited"].append({"ticker": t, "reason": why})
-    nf = [r for r in scored if r.get("altman") is None and r.get("ebitda_margin", {}).get("latest_pct") is None]
+    nf = [r for r in scored if r.get("altman") is None and (r.get("ebitda_margin") or {}).get("latest_pct") is None]
     gap = round(100 * len(nf) / max(len(scored), 1), 1)   # share of scored names with BOTH Altman Z and margin blank
     if gap > 60: print(f"DATA GAP: {gap}% of scored names have no Altman Z or margin (Yahoo income statement likely missing)")
     out = {"data_gap_pct": gap, "run_date": today, "generated_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"),
