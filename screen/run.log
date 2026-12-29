@@ -1,4 +1,4 @@
-universe 271
+universe 270
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -218,11 +218,11 @@ universe 271
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
+40 CPRT
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-40 PUK
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -415,7 +415,7 @@ universe 271
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-80 TU
+80 ZTO
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -572,7 +572,7 @@ universe 271
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-120 FMS
+120 QXO
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -729,7 +729,7 @@ universe 271
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-160 HBM
+160 XP
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -928,7 +928,7 @@ universe 271
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-200 CAG
+200 BZ
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1083,21 +1083,12 @@ universe 271
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
-/home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
-  "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-/home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
-/home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
-/home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
-  "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
-240 AG
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1110,6 +1101,7 @@ universe 271
   cutoff = dt.datetime.utcnow() - dt.timedelta(days=days)
 /home/runner/work/Default/Default/screen/screen.py:243: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
+240 OCTV
 /home/runner/work/Default/Default/screen/screen.py:166: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   "fetched_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")}
 /home/runner/work/Default/Default/screen/screen.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -1232,4 +1224,4 @@ universe 271
   "next_earnings": dt.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d") if ts else None})
 /home/runner/work/Default/Default/screen/screen.py:299: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   out = {"data_gap_pct": gap, "run_date": today, "generated_at": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"),
-done {'universe': 271, 'scored': 204, 'skipped': 67, 'skip_reasons': {'not cheap': 43, 'market value below floor': 19, 'penny stock': 5}} top10 ['ZTO', 'HMY', 'CVE', 'TME', 'SM', 'SBSW', 'MGY', 'GEN', 'SAN', 'ING']
+done {'universe': 270, 'scored': 203, 'skipped': 67, 'skip_reasons': {'penny stock': 5, 'market value below floor': 18, 'not cheap': 44}} top10 ['ZTO', 'HMY', 'SM', 'CVE', 'TME', 'OSCR', 'SBSW', 'MGY', 'GEN', 'SAN']
